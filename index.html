@@ -184,25 +184,25 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.12)}
       <p class=cap>Етапи оплати</p>
       <div class=bar>
         <div class="seg s1" id=s1><b id=s1b></b><span>Перший внесок</span></div>
-        <div class="seg s2" id=s2><b id=s2b></b><span>До отримання ключів<br>без здорожчання</span></div>
+        <div class="seg s2" id=s2><b id=s2b></b><span>До 50%<br>без здорожчання</span></div>
         <div class="seg s3" id=s3><b>50%</b><span id=s3s></span></div>
       </div>
       <div class=tl aria-hidden=true><i style="left:5px"></i><i class=k id=kd></i><i style="left:calc(100% - 5px)"></i></div>
-      <div class=tll aria-hidden=true><span class=a>Договір<small>сьогодні</small></span><span class=b id=kl>Ключі<small id=kls></small></span><span class=c>Завершення<br>виплат<small id=kcs></small></span></div>
+      <div class=tll aria-hidden=true><span class=a>Договір<small>сьогодні</small></span><span class=b id=kl>50%<small id=kls></small></span><span class=c>Завершення<br>виплат<small id=kcs></small></span></div>
     </section>
     <section class=card aria-label="Розрахунок">
       <div class=sl><label for=area>Площа</label><input class="v num" id=area-v type=text inputmode=decimal autocomplete=off enterkeyhint=done aria-label="Площа, м², ввести вручну"><input id=area type=range min=20 max=150 step=0.5 value=70></div>
       <div class=sl><label for=price>Ціна за м²</label><input class="v num" id=price-v type=text inputmode=decimal autocomplete=off enterkeyhint=done aria-label="Ціна за м², ввести вручну"><input id=price type=range min=20000 max=120000 step=500 value=54000></div>
       <div class=sl><label for=fp>Перший внесок</label><input class="v num" id=fp-v type=text inputmode=decimal autocomplete=off enterkeyhint=done aria-label="Перший внесок, %, ввести вручну"><input id=fp type=range min=0 max=50 step=1 value=10></div>
-      <div class=sl><label for=n1>До отримання ключів, міс.</label><input class="v num" id=n1-v type=text inputmode=decimal autocomplete=off enterkeyhint=done aria-label="Місяців до отримання ключів, ввести вручну"><input id=n1 type=range min=3 max=48 step=1 value=12></div>
-      <div class=sl><label for=n2>Строк розстрочки після отримання ключів</label><input class="v num" id=n2-v type=text inputmode=decimal autocomplete=off enterkeyhint=done aria-label="Років розстрочки після отримання ключів, ввести вручну"><input id=n2 type=range min=0.5 max=10 step=0.5 value=5></div>
+      <div class=sl><label for=n1>До 50%, міс.</label><input class="v num" id=n1-v type=text inputmode=decimal autocomplete=off enterkeyhint=done aria-label="Місяців до сплати 50%, ввести вручну"><input id=n1 type=range min=3 max=48 step=1 value=12></div>
+      <div class=sl><label for=n2>Строк розстрочки після 50%</label><input class="v num" id=n2-v type=text inputmode=decimal autocomplete=off enterkeyhint=done aria-label="Років розстрочки після сплати 50%, ввести вручну"><input id=n2 type=range min=0.5 max=10 step=0.5 value=5></div>
       <div class=sl><label for=rate>Річне здорожчання, %</label><input class="v num" id=rate-v type=text inputmode=decimal autocomplete=off enterkeyhint=done aria-label="Річне здорожчання, %, ввести вручну"><small class=hint id=rate-h></small><input id=rate type=range min=0 max=12 step=0.5 value=6></div>
     </section>
   </div>
   <aside class=side aria-live=polite>
     <div class="card hero">
-      <div><div class=l>Щомісяця до отримання ключів</div><div class="n num" id=o-m1></div><div class=s id=o-m1s></div></div>
-      <div><div class=l id=o-m2l>Перший платіж після отримання ключів</div><div class="n num" id=o-m2></div><div class=s id=o-m2a></div>
+      <div><div class=l>Щомісяця до 50%</div><div class="n num" id=o-m1></div><div class=s id=o-m1s></div></div>
+      <div><div class=l id=o-m2l>Перший платіж після 50%</div><div class="n num" id=o-m2></div><div class=s id=o-m2a></div>
         <details class=sched id=sched><summary>Усі платежі по місяцях</summary><div class=list id=list></div></details>
         <div class=lastw id=lastw><div class=l>Останній платіж</div><div class="n num" id=o-m2s></div></div></div>
     </div>
@@ -216,7 +216,7 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.12)}
 </div>
 
 </main>
-<div class=edge id=edge aria-hidden=true></div><div class=mini id=mini aria-hidden=true><div><div class=l>Щомісяця до&nbsp;ключів</div><div class=n id=mn1></div></div><div><div class=l id=ml2>Перший платіж після&nbsp;ключів</div><div class=n id=mn2></div></div><div id=mc3><div class=l>Останній платіж</div><div class=n id=mn3></div></div></div>
+<div class=edge id=edge aria-hidden=true></div><div class=mini id=mini aria-hidden=true><div><div class=l>Щомісяця до&nbsp;50%</div><div class=n id=mn1></div></div><div><div class=l id=ml2>Перший платіж після&nbsp;50%</div><div class=n id=mn2></div></div><div id=mc3><div class=l>Останній платіж</div><div class=n id=mn3></div></div></div>
 
 <script>
 const DUMMY=document.createElement('div');DUMMY.style.setProperty=()=>{};const $=id=>document.getElementById(id)||DUMMY;
@@ -253,8 +253,8 @@ let S=null;
 const p2=x=>pct(x.toFixed(2).replace(/\.00$/,''))+'%';
 function list(){if(!S)return;const o=['<div class="r hd"><span>Платіж</span><i>% платежу</i><b>Сума</b></div>'];
   if(S.F)o.push('<h4>При підписанні договору</h4><div class=r><span>Внесок</span><i>'+p2(S.F/S.P*100)+'</i><b>'+mt(S.F)+'</b></div>');
-  for(let i=0;i<S.n1;i++){if(i%12===0)o.push('<h4>До отримання ключів'+(S.n1>12?', '+(i/12+1)+'-й рік':'')+'</h4>');o.push('<div class=r><span>'+(i+1)+'-й місяць</span><i>'+p2(S.m1/S.P*100)+'</i><b>'+mt(S.m1)+'</b></div>')}
-  for(let i=0;i<S.n2;i++){const a=S.m2*Math.pow(1+S.g,i);if(i%12===0)o.push('<h4>Після отримання ключів, '+(i/12+1)+'-й рік</h4>');o.push('<div class=r><span>'+(i+1)+'-й місяць</span><i>'+p2(a/S.A*50)+'</i><b>'+mt(a)+'</b></div>')}
+  for(let i=0;i<S.n1;i++){if(i%12===0)o.push('<h4>До 50%'+(S.n1>12?', '+(i/12+1)+'-й рік':'')+'</h4>');o.push('<div class=r><span>'+(i+1)+'-й місяць</span><i>'+p2(S.m1/S.P*100)+'</i><b>'+mt(S.m1)+'</b></div>')}
+  for(let i=0;i<S.n2;i++){const a=S.m2*Math.pow(1+S.g,i);if(i%12===0)o.push('<h4>Після 50%, '+(i/12+1)+'-й рік</h4>');o.push('<div class=r><span>'+(i+1)+'-й місяць</span><i>'+p2(a/S.A*50)+'</i><b>'+mt(a)+'</b></div>')}
   o.push('<p class=note>% платежу рахується так, як у графіку «Республіки»: яку частину всієї розстрочки становить цей платіж. Разом усі платежі дають 100%.</p>');
   $('list').innerHTML=o.join('')}
 /* числа не стрибають, а плавно доїжджають до нового значення; рух перехоплюється з поточного місця */
@@ -277,13 +277,13 @@ function calc(){
   num('o-m1',m1,mb);
   $('o-m1s').textContent=v.n1+' однакових щомісячних платежів';
   num('o-m2',m2,mb);
-  $('o-m2a').textContent=g?'':n2+' однакових щомісячних платежів';$('o-m2a').hidden=!!g;txt('o-m2l',(g?'Перший платіж':'Щомісяця')+' після отримання ключів');
+  $('o-m2a').textContent=g?'':n2+' однакових щомісячних платежів';$('o-m2a').hidden=!!g;txt('o-m2l',(g?'Перший платіж':'Щомісяця')+' після 50%');
   $('lastw').hidden=!g;num('o-m2s',last,mb);
   S={F,m1,n1:v.n1,m2,g,n2,P,A:after};if($('sched').open)list();
-  const T=v.n1+n2;txt('tot',term(T));$('tots').textContent=v.n1+' міс до отримання ключів і '+ym(n2)+' після';
-  $('rate-h').textContent=g?'Діє лише після отримання ключів: кожен платіж на '+pct((g*100).toFixed(2))+'% більший за попередній':'Без здорожчання: усі платежі після отримання ключів однакові';
+  const T=v.n1+n2;txt('tot',term(T));$('tots').textContent=v.n1+' міс до 50% і '+ym(n2)+' після';
+  $('rate-h').textContent=g?'Діє лише після сплати 50%: кожен платіж на '+pct((g*100).toFixed(2))+'% більший за попередній':'Без здорожчання: усі платежі після 50% однакові';
   num('mn1',m1,mb);num('mn2',m2,mb);num('mn3',last,mb);
-  $('mc3').hidden=!g;$('mini').classList.toggle('two',!g);if(window.edgeH)edgeH();$('ml2').innerHTML=(g?'Перший платіж':'Щомісяця')+' після&nbsp;ключів';
+  $('mc3').hidden=!g;$('mini').classList.toggle('two',!g);if(window.edgeH)edgeH();$('ml2').innerHTML=(g?'Перший платіж':'Щомісяця')+' після&nbsp;50%';
   num('o-p',P,mt);
   num('o-f',F,mt,'немає');
   num('o-mk',mk,mt,'немає');
@@ -294,7 +294,7 @@ function calc(){
   $('s1').hidden=!v.fp;$('s1b').textContent=pct(+v.fp.toFixed(2))+'%';$('s2b').textContent=pct(+(50-v.fp).toFixed(2))+'%';
   $('s1').style.flexGrow=v.fp;$('s2').style.flexGrow=50-v.fp;$('s3').style.flexGrow=50;
   $('s2').hidden=v.fp>=50;
-  $('s3s').innerHTML=v.rate?'Після отримання ключів':'Після отримання ключів<br>без здорожчання';
+  $('s3s').innerHTML=v.rate?'Після 50%':'Після 50%<br>без здорожчання';
   $('s3').classList.toggle('free',!v.rate);
   $('leg2').hidden=!v.rate;
   $('kls').textContent='через '+v.n1+' міс';
